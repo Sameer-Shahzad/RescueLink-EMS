@@ -1,0 +1,136 @@
+{
+  "volunteers": [
+    {
+      "badgeID": 1001,
+      "currentMissionID": 0,
+      "fatigue": 0,
+      "missionsCompleted": 0,
+      "name": "Ahmed Khan",
+      "role": "Medical",
+      "stationID": 1,
+      "status": "IDLE"
+    },
+    {
+      "badgeID": 1002,
+      "currentMissionID": 1013,
+      "fatigue": 40,
+      "missionsCompleted": 1,
+      "name": "Sara Ali",
+      "role": "Fire",
+      "stationID": 1,
+      "status": "ASSIGNED"
+    },
+    {
+      "badgeID": 2001,
+      "name": "Usman Tariq",
+      "role": "Rescue",
+      "stationID": 2
+    },
+    {
+      "badgeID": 2002,
+      "currentMissionID": 1016,
+      "fatigue": 70,
+      "missionsCompleted": 2,
+      "name": "Fatima Noor",
+      "role": "Medical",
+      "stationID": 2,
+      "status": "ASSIGNED"
+    },
+    {
+      "badgeID": 3001,
+      "currentMissionID": 0,
+      "fatigue": 0,
+      "missionsCompleted": 1,
+      "name": "Hassan Malik",
+      "role": "Fire",
+      "stationID": 3,
+      "status": "IDLE"
+    },
+    {
+      "badgeID": 3002,
+      "currentMissionID": 0,
+      "fatigue": 40,
+      "missionsCompleted": 1,
+      "name": "Ayesha Iqbal",
+      "role": "Rescue",
+      "stationID": 3,
+      "status": "IDLE"
+    },
+    {
+      "badgeID": 1003,
+      "currentMissionID": 0,
+      "fatigue": 40,
+      "missionsCompleted": 1,
+      "name": "adam",
+      "role": "Fire",
+      "stationID": 1,
+      "status": "IDLE"
+    },
+    {
+      "badgeID": 1004,
+      "name": "umair",
+      "role": "Medical",
+      "stationID": 1
+    },
+    {
+      "badgeID": 1005,
+      "currentMissionID": 1008,
+      "fatigue": 20,
+      "missionsCompleted": 0,
+      "name": "ali khan",
+      "role": "Rescue",
+      "stationID": 1,
+      "status": "ON_MISSION"
+    },
+    {
+      "badgeID": 1006,
+      "currentMissionID": 1009,
+      "fatigue": 20,
+      "missionsCompleted": 0,
+      "name": "ali riaz",
+      "role": "Rescue",
+      "stationID": 1,
+      "status": "ASSIGNED"
+    },
+    {
+      "badgeID": 2003,
+      "currentMissionID": 1010,
+      "fatigue": 20,
+      "missionsCompleted": 0,
+      "name": "sam",
+      "role": "Fire",
+      "stationID": 2,
+      "status": "ASSIGNED"
+    },
+    {
+      "badgeID": 2004,
+      "currentMissionID": 1012,
+      "fatigue": 20,
+      "missionsCompleted": 1,
+      "name": "sahil",
+      "role": "Medical",
+      "stationID": 2,
+      "status": "ON_MISSION"
+    },
+    {
+      "badgeID": 3003,
+      "currentMissionID": 1014,
+      "fatigue": 20,
+      "missionsCompleted": 0,
+      "name": "makdoom",
+      "role": "Rescue",
+      "stationID": 3,
+      "status": "ASSIGNED"
+    },
+    {
+      "badgeID": 2005,
+      "currentMissionID": 1015,
+      "fatigue": 20,
+      "missionsCompleted": 0,
+      "name": "adeel",
+      "role": "Fire",
+      "stationID": 2,
+      "status": "ASSIGNED"
+    }
+  ]
+}

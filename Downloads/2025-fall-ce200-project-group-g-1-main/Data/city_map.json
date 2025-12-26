@@ -1,0 +1,126 @@
+{
+  "zones": [
+    {
+      "name": "Head Office",
+      "nodeID": 0,
+      "roads": [
+        {
+          "destID": 4,
+          "weight": 5
+        },
+        {
+          "destID": 1,
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "name": "Shahdara",
+      "nodeID": 1,
+      "roads": [
+        {
+          "destID": 6,
+          "weight": 8
+        },
+        {
+          "destID": 0,
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "name": "Thokar",
+      "nodeID": 2,
+      "roads": [
+        {
+          "destID": 4,
+          "weight": 7
+        },
+        {
+          "destID": 3,
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "name": "DHA",
+      "nodeID": 3,
+      "roads": [
+        {
+          "destID": 5,
+          "weight": 4
+        },
+        {
+          "destID": 4,
+          "weight": 12
+        },
+        {
+          "destID": 2,
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "name": "Gulberg",
+      "nodeID": 4,
+      "roads": [
+        {
+          "destID": 6,
+          "weight": 10
+        },
+        {
+          "destID": 5,
+          "weight": 3
+        },
+        {
+          "destID": 3,
+          "weight": 12
+        },
+        {
+          "destID": 2,
+          "weight": 7
+        },
+        {
+          "destID": 0,
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "name": "Liberty",
+      "nodeID": 5,
+      "roads": [
+        {
+          "destID": 6,
+          "weight": 5
+        },
+        {
+          "destID": 4,
+          "weight": 3
+        },
+        {
+          "destID": 3,
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "name": "Johar Town",
+      "nodeID": 6,
+      "roads": [
+        {
+          "destID": 5,
+          "weight": 5
+        },
+        {
+          "destID": 4,
+          "weight": 10
+        },
+        {
+          "destID": 1,
+          "weight": 8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "linkedID": -1,
+      "password": "admin123",
+      "role": "Admin",
+      "username": "admin"
+    },
+    {
+      "linkedID": 1,
+      "password": "pass1",
+      "role": "Station",
+      "username": "station1"
+    },
+    {
+      "linkedID": 2,
+      "password": "pass2",
+      "role": "Station",
+      "username": "station2"
+    },
+    {
+      "linkedID": 3,
+      "password": "pass3",
+      "role": "Station",
+      "username": "station3"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "resources": [
+    {
+      "name": "Ambulance",
+      "quantity": 16,
+      "type": "Vehicle"
+    },
+    {
+      "name": "Fire Truck",
+      "quantity": 6,
+      "type": "Vehicle"
+    },
+    {
+      "name": "Rescue Van",
+      "quantity": 9,
+      "type": "Vehicle"
+    },
+    {
+      "name": "Motorbike Response Unit",
+      "quantity": 7,
+      "type": "Vehicle"
+    },
+    {
+      "name": "BloodBags",
+      "quantity": 11,
+      "type": "Medical"
+    },
+    {
+      "name": "Medical kits",
+      "quantity": 5,
+      "type": "Medical"
+    },
+    {
+      "name": "Defibrillator",
+      "quantity": 4,
+      "type": "Medical"
+    },
+    {
+      "name": "Oxygen Cylinder",
+      "quantity": 12,
+      "type": "Medical"
+    },
+    {
+      "name": "Stretcher",
+      "quantity": 10,
+      "type": "Equipment"
+    },
+    {
+      "name": "Spinal Board",
+      "quantity": 6,
+      "type": "Equipment"
+    },
+    {
+      "name": "Thermal Blanket",
+      "quantity": 15,
+      "type": "Equipment"
+    },
+    {
+      "name": "Rescue Rope",
+      "quantity": 20,
+      "type": "Equipment"
+    },
+    {
+      "name": "Hydraulic Cutter",
+      "quantity": 3,
+      "type": "Equipment"
+    },
+    {
+      "name": "First Aid Box",
+      "quantity": 14,
+      "type": "Medical"
+    },
+    {
+      "name": "Ventilator",
+      "quantity": 2,
+      "type": "Medical"
+    }
+  ]
+}

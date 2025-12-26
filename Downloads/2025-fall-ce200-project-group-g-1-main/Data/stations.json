@@ -1,0 +1,19 @@
+{
+  "stations": [
+    {
+      "name": "Alpha Station",
+      "nodeID": 1,
+      "stationID": 1
+    },
+    {
+      "name": "Beta Station",
+      "nodeID": 2,
+      "stationID": 2
+    },
+    {
+      "name": "Gamma Station",
+      "nodeID": 3,
+      "stationID": 3
+    }
+  ]
+}
